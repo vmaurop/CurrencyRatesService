@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyRatesService.Gateway", "CurrencyRatesService.Gateway\CurrencyRatesService.Gateway.csproj", "{43A8F57A-20AF-46AC-B118-9815080CA8A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyRatesService.Core", "CurrencyRatesService.Core\CurrencyRatesService.Core.csproj", "{AD485206-C6D7-4236-AF02-63AEC5DF19E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyRatesService.Data", "CurrencyRatesService.Data\CurrencyRatesService.Data.csproj", "{58C573DB-D8C8-4935-B37F-6CC03FE001B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyRatesService.WebApi", "CurrencyRatesService.WebApi\CurrencyRatesService.WebApi.csproj", "{BC59D0B5-DC0B-4B17-AB18-CBADD0BAD231}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyRatesService.Tests", "CurrencyRatesService.Tests\CurrencyRatesService.Tests.csproj", "{7113C114-4473-45CD-88EA-5292DCD53AB2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyRatesService.Worker", "CurrencyRatesService.Worker\CurrencyRatesService.Worker.csproj", "{C182A271-D8A7-4168-ADD0-40E268FCB385}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{43A8F57A-20AF-46AC-B118-9815080CA8A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43A8F57A-20AF-46AC-B118-9815080CA8A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43A8F57A-20AF-46AC-B118-9815080CA8A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43A8F57A-20AF-46AC-B118-9815080CA8A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD485206-C6D7-4236-AF02-63AEC5DF19E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD485206-C6D7-4236-AF02-63AEC5DF19E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD485206-C6D7-4236-AF02-63AEC5DF19E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD485206-C6D7-4236-AF02-63AEC5DF19E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{58C573DB-D8C8-4935-B37F-6CC03FE001B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58C573DB-D8C8-4935-B37F-6CC03FE001B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58C573DB-D8C8-4935-B37F-6CC03FE001B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58C573DB-D8C8-4935-B37F-6CC03FE001B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC59D0B5-DC0B-4B17-AB18-CBADD0BAD231}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC59D0B5-DC0B-4B17-AB18-CBADD0BAD231}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC59D0B5-DC0B-4B17-AB18-CBADD0BAD231}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC59D0B5-DC0B-4B17-AB18-CBADD0BAD231}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7113C114-4473-45CD-88EA-5292DCD53AB2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7113C114-4473-45CD-88EA-5292DCD53AB2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7113C114-4473-45CD-88EA-5292DCD53AB2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7113C114-4473-45CD-88EA-5292DCD53AB2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C182A271-D8A7-4168-ADD0-40E268FCB385}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C182A271-D8A7-4168-ADD0-40E268FCB385}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C182A271-D8A7-4168-ADD0-40E268FCB385}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C182A271-D8A7-4168-ADD0-40E268FCB385}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4B5F965F-E34B-40B2-977D-59C9DC6FB6F7}
+	EndGlobalSection
+EndGlobal
